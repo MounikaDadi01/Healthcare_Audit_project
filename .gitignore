@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+backend/venv/
+backend/data/chroma_db/
+backend/data/uploads/
+backend/data/app.db
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+readily_takehome/

@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sse-starlette
+PyMuPDF
+sentence-transformers
+litellm
+aiosqlite
+pydantic
+pydantic-settings
+python-dotenv
+httpx

@@ -1,0 +1,7 @@
+DO NOT USE THE FOLLOWING PORTS:
+- 8000
+- Any ports used by Supabase Docker (5432, 8000, 8443, 9000, 54321, 54322, 54323, 54324, 54325, 54326)
+
+USE THESE ASSIGNED PORTS:
+- 3030 (frontend)
+- 8030 (backend API)
